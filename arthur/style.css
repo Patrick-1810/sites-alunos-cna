@@ -1,0 +1,339 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: #080808;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 3px solid #b30000;
+}
+
+header h1 {
+    color: #ff2020;
+    font-size: 36px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 20px #b30000;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff2020;
+}
+
+/* Página inicial */
+
+.inicio {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 70px 8%;
+    background: radial-gradient(
+        ellipse at right,
+        #420000,
+        #0d0d0d 70%
+    );
+}
+
+.apresentacao {
+    max-width: 600px;
+}
+
+.aviso {
+    color: #ff3030;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.apresentacao h2 {
+    font-size: 52px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.apresentacao p {
+    color: #bcbcbc;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.imagem-principal {
+    width: 320px;
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 0 40px #a00000;
+    transition: 0.4s;
+}
+
+.imagem-principal:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 60px red;
+}
+
+/* Botão */
+
+.botao {
+    display: inline-block;
+    background-color: #b30000;
+    color: white;
+    padding: 16px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #ff2020;
+    box-shadow: 0 0 20px #ff2020;
+}
+
+/* Seções */
+
+.secao {
+    padding: 60px 8%;
+}
+
+.secao h2,
+.sobre h2 {
+    color: #ff2020;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: #181818;
+    border: 1px solid #3d1515;
+    border-radius: 10px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #ff2020;
+    box-shadow: 0 0 25px #660000;
+}
+
+.emoji {
+    font-size: 40px;
+}
+
+.card h3 {
+    color: #ff3030;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #bcbcbc;
+    line-height: 1.7;
+}
+
+/* Sobre o autor */
+
+.sobre {
+    background-color: #140505;
+    padding: 60px 10%;
+    text-align: center;
+    border-top: 1px solid #500000;
+}
+
+.sobre p {
+    max-width: 750px;
+    margin: auto;
+    color: #bcbcbc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #050505;
+    padding: 35px;
+    text-align: center;
+    border-top: 2px solid #b30000;
+}
+
+footer p {
+    color: #888888;
+    font-size: 14px;
+    margin: 10px;
+}
+
+footer p:last-child {
+    color: #ff2020;
+    letter-spacing: 3px;
+}
+
+
+/* CREEPYPASTAS */
+
+.descricao-historias {
+    text-align: center;
+    color: #999999;
+    margin-bottom: 40px;
+    font-size: 17px;
+}
+
+.cards {
+    align-items: start;
+}
+
+.categoria {
+    display: block;
+    color: #ff3030;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.imagem-historia {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    background-color: #0a0a0a;
+    border-radius: 8px;
+    border: 1px solid #500000;
+    margin-bottom: 15px;
+}
+
+details {
+    margin-top: 25px;
+}
+
+summary {
+    background-color: #b30000;
+    color: white;
+    padding: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    list-style: none;
+    transition: 0.3s;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary:hover {
+    background-color: #ff2020;
+    box-shadow: 0 0 15px #b30000;
+}
+
+summary::after {
+    content: " +";
+}
+
+details[open] summary::after {
+    content: " -";
+}
+
+.texto-historia {
+    margin-top: 25px;
+    border-top: 1px solid #500000;
+    padding-top: 20px;
+}
+
+.texto-historia p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.texto-historia .frase-terror {
+    color: #ff3030;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    background-color: #290505;
+    border-left: 3px solid red;
+    padding: 18px;
+    text-shadow: 0 0 8px #b30000;
+}
+
+.aviso-ficcao {
+    text-align: center;
+    color: #777777;
+    font-size: 13px;
+    margin-top: 40px;
+}
+
+/* Adaptação para celulares */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .apresentacao h2 {
+        font-size: 35px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos dos Alunos</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            color: #94a3b8;
+        }
+
+        .projetos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 35px;
+            border-radius: 15px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .card span {
+            font-size: 45px;
+        }
+
+        .card p {
+            color: #94a3b8;
+        }
+
+        a {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        a:hover {
+            background: white;
+        }
+
+        footer {
+            padding: 40px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🚀 Projetos dos Alunos</h1>
+        <p>Mostra de projetos de desenvolvimento web</p>
+    </header>
+
+    <main class="projetos">
+
+        <div class="card">
+            <span>🌊</span>
+            <h2>Enzo</h2>
+            <p>Conheça meu projeto.</p>
+            <a href="./enzo/index.html">Acessar site</a>
+        </div>
+
+        <div class="card">
+            <span>💻</span>
+            <h2>Gabriel</h2>
+            <p>Conheça meu projeto.</p>
+            <a href="./gabriel/index.html">Acessar site</a>
+        </div>
+
+        <div class="card">
+            <span>🎮</span>
+            <h2>Rafael</h2>
+            <p>Conheça meu projeto.</p>
+            <a href="./Rafael/index.html">Acessar site</a>
+        </div>
+
+        <div class="card">
+            <span>🎬</span>
+            <h2>Vicente</h2>
+            <p>Conheça meu projeto.</p>
+            <a href="./vicente/index.html">Acessar site</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Turma de Programação e Desenvolvimento Web</p>
+        <p>2026 - Projetos dos Alunos</p>
+    </footer>
+
+</body>
+</html>

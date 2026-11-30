@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>StreamX — Transmissões ao vivo</title>
+</head>
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <header class="header">
+
+        <div class="header-inner">
+
+            <a href="index.html" class="logo">
+                Stream<span>X</span>
+            </a>
+
+            <form class="search-form" role="search">
+
+                <label for="campo-busca" class="sr-only">
+                    Buscar transmissões, canais ou categorias
+                </label>
+
+                <input
+                    id="campo-busca"
+                    type="search"
+                    class="search-input"
+                    placeholder="Buscar lives, canais ou jogos..."
+                    autocomplete="off"
+                >
+
+                <button type="submit" class="search-btn">
+                    Buscar
+                </button>
+
+            </form>
+
+            <nav class="nav">
+                <a href="#explorar">Explorar</a>
+                <a href="#ao-vivo">Ao vivo</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#transmitir" class="btn-transmissao">
+                    Transmitir
+                </a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENU LATERAL -->
+    <aside class="sidebar">
+
+        <span class="sidebar-titulo">MENU</span>
+
+        <nav class="sidebar-nav">
+
+            <a href="#explorar" class="ativo">
+                ⌂ &nbsp; Início
+            </a>
+
+            <a href="#ao-vivo">
+                ◉ &nbsp; Ao vivo
+            </a>
+
+            <a href="#categorias">
+                ▦ &nbsp; Categorias
+            </a>
+
+            <a href="#transmitir">
+                ▷ &nbsp; Transmitir
+            </a>
+
+        </nav>
+
+        <div class="sidebar-divisor"></div>
+
+        <span class="sidebar-titulo">CATEGORIAS</span>
+
+        <nav class="sidebar-nav">
+
+            <a href="#categorias">🎮 Jogos</a>
+            <a href="#categorias">🎙️ Conversas</a>
+            <a href="#categorias">🎵 Música</a>
+            <a href="#categorias">🏆 Esportes</a>
+            <a href="#categorias">💻 Tecnologia</a>
+
+        </nav>
+
+        <div class="sidebar-info">
+            <div class="status"></div>
+            StreamX
+        </div>
+
+    </aside>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main" id="explorar">
+
+        <div class="container">
+
+            <!-- BANNER PRINCIPAL -->
+            <section class="hero" id="ao-vivo">
+
+                <div class="hero-texto">
+
+                    <div class="etiqueta">
+                        <span class="ponto"></span>
+                        TRANSMISSÕES AO VIVO
+                    </div>
+
+                    <h1>Stream<span>X</span></h1>
+
+                    <p>
+                        Um espaço para assistir, transmitir e compartilhar conteúdos ao vivo.
+                    </p>
+
+                    <div class="hero-botoes">
+
+                        <a href="#categorias" class="botao">
+                            Explorar conteúdos
+                        </a>
+
+                        <a href="#transmitir" class="botao-secundario">
+                            Começar a transmitir
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-imagem">
+
+                    <img
+                        src="imagemstremer.png"
+                        alt="Streamer transmitindo ao vivo no StreamX"
+                        class="banner-img"
+                    >
+
+                    <div class="imagem-legenda">
+                        <span class="ponto"></span>
+                        Universo StreamX
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CATEGORIAS -->
+            <section class="secao" id="categorias">
+
+                <div class="secao-cabecalho">
+
+                    <div>
+                        <span class="subtitulo">DESCUBRA NOVOS CONTEÚDOS</span>
+                        <h2>Categorias</h2>
+                    </div>
+
+                </div>
+
+                <div class="grade-categorias">
+
+                    <article class="card-categoria jogos">
+                        <span class="icone">🎮</span>
+                        <h3>Jogos</h3>
+                        <p>Gaming</p>
+                    </article>
+
+                    <article class="card-categoria conversas">
+                        <span class="icone">🎙️</span>
+                        <h3>Conversas</h3>
+                        <p>Just Chatting</p>
+                    </article>
+
+                    <article class="card-categoria musica">
+                        <span class="icone">🎵</span>
+                        <h3>Música</h3>
+                        <p>Music</p>
+                    </article>
+
+                    <article class="card-categoria esportes">
+                        <span class="icone">🏆</span>
+                        <h3>Esportes</h3>
+                        <p>Sports</p>
+                    </article>
+
+                    <article class="card-categoria tecnologia">
+                        <span class="icone">💻</span>
+                        <h3>Tecnologia</h3>
+                        <p>Technology</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- SOBRE TRANSMISSÕES -->
+            <section class="secao" id="transmitir">
+
+                <span class="subtitulo">PARA CRIADORES DE CONTEÚDO</span>
+
+                <h2>Como fazer uma boa live?</h2>
+
+                <div class="card-informacao">
+
+                    <div class="informacao-icone">🎥</div>
+
+                    <div class="informacao-texto">
+
+                        <h3>Dicas para suas transmissões</h3>
+
+                        <p>Fazer uma live com bom engajamento depende de preparo prévio, ritmo e interação genuína com quem está assistindo. 
+                            Tudo começa antes da transmissão ao definir um tema claro, divulgar o horário com antecedência e garantir um áudio limpo 
+                            e estável, pois os primeiros minutos exigem energia, clareza e ausência de silêncios longos para reter o público. Durante a live,
+                            o segredo é transformar espectadores em participantes ativos respondendo comentários pelo nome, fazendo perguntas diretas e 
+                            criando dinâmicas como enquetes ou desafios sugeridos pelo chat, mantendo blocos variados para evitar monotonia e transformando 
+                            os melhores momentos em cortes para atrair novas pessoas nas próximas transmissões.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="grade-dicas">
+
+                    <article class="card-dica">
+
+                        <span>01</span>
+
+                        <h3>Planejamento</h3>
+
+                        <p>Defina um tema e organize sua transmissão.</p>
+
+                    </article>
+
+                    <article class="card-dica">
+
+                        <span>02</span>
+
+                        <h3>Interação</h3>
+
+                        <p>Converse e interaja com seu público.</p>
+
+                    </article>
+
+                    <article class="card-dica">
+
+                        <span>03</span>
+
+                        <h3>Qualidade</h3>
+
+                        <p>Garanta uma boa imagem e um áudio limpo.</p>
+
+                    </article>
+
+                    <article class="card-dica">
+
+                        <span>04</span>
+
+                        <h3>Engajamento</h3>
+
+                        <p>Crie experiências que aproximem sua comunidade.</p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- RODAPÉ -->
+        <footer class="footer">
+
+            <div class="footer-inner">
+
+                <div>
+
+                    <a href="#explorar" class="logo">
+                        Stream<span>X</span>
+                    </a>
+
+                    <p>&copy; 2026 StreamX. Todos os direitos reservados.</p>
+
+                </div>
+
+                <nav class="footer-nav">
+
+                    <a href="#">Sobre</a>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Privacidade</a>
+                    <a href="#">Contato</a>
+
+                </nav>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>

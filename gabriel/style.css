@@ -1,0 +1,379 @@
+
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0c120f;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: #101c15;
+    border-bottom: 2px solid #39e675;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    color: #39e675;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #39e675;
+}
+
+/* Apresentação */
+
+.inicio {
+    min-height: 580px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 15, 9, 0.95),
+            rgba(5, 15, 9, 0.35)
+        ),
+        url("imagens/estadio.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 70px 8%;
+}
+
+.destaque {
+    color: #39e675;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.inicio h2 {
+    font-size: clamp(38px, 6vw, 76px);
+    line-height: 1.1;
+    max-width: 800px;
+    margin-bottom: 25px;
+}
+
+.inicio p {
+    color: #d1d5d2;
+    max-width: 550px;
+    font-size: 19px;
+    margin-bottom: 35px;
+}
+
+.botao {
+    background-color: #39e675;
+    color: #07150b;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #ffffff;
+    transform: translateY(-4px);
+}
+
+/* Conteúdo principal */
+
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 6%;
+}
+
+.secao {
+    padding: 65px 0;
+}
+
+.titulo {
+    font-size: 32px;
+    border-left: 5px solid #39e675;
+    padding-left: 18px;
+    margin-bottom: 30px;
+}
+
+.subtitulo {
+    color: #aebbb2;
+    margin-top: -15px;
+    margin-bottom: 30px;
+}
+
+/* Notícias e clubes */
+
+.noticia {
+    display: flex;
+    background-color: #16231b;
+    border: 1px solid #2c4032;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.noticia:hover {
+    border-color: #39e675;
+}
+
+.noticia img {
+    width: 45%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+.conteudo {
+    padding: 35px;
+    flex: 1;
+}
+
+.categoria {
+    color: #39e675;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.conteudo h3 {
+    font-size: 32px;
+    margin: 10px 0 20px;
+}
+
+.conteudo p {
+    color: #c3cec6;
+    margin-bottom: 15px;
+}
+
+.conteudo ul {
+    padding-left: 22px;
+    color: #e2e2e2;
+}
+
+.conteudo li {
+    margin-bottom: 7px;
+}
+
+/* Internacional */
+
+.colorado {
+    background-color: #251416;
+    border-color: #76242a;
+}
+
+.colorado .categoria {
+    color: #ff5050;
+}
+
+.colorado:hover {
+    border-color: #ff5050;
+}
+
+/* Cards dos campeonatos */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: #16231b;
+    border: 1px solid #2c4032;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #39e675;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-conteudo {
+    padding: 25px;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin: 10px 0 15px;
+}
+
+.card p {
+    color: #bfcac2;
+    margin-bottom: 15px;
+}
+
+.card a {
+    color: #39e675;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    color: white;
+}
+
+/* Curiosidades */
+
+.curiosidades {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.curiosidade {
+    background-color: #16231b;
+    border: 1px solid #2c4032;
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.curiosidade:hover {
+    transform: translateY(-5px);
+    border-color: #e7c45b;
+}
+
+.curiosidade span {
+    font-size: 40px;
+}
+
+.curiosidade h3 {
+    color: #e7c45b;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.curiosidade p {
+    color: #bfcac2;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #080e0a;
+    border-top: 2px solid #39e675;
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    color: #39e675;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #aebbb2;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Adaptação para tablets e celulares */
+
+@media (max-width: 900px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .cards,
+    .curiosidades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .noticia {
+        flex-direction: column;
+    }
+
+    .noticia img {
+        width: 100%;
+        height: 300px;
+        min-height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .cards,
+    .curiosidades {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio {
+        min-height: 500px;
+    }
+
+    .titulo {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .conteudo {
+        padding: 22px;
+    }
+
+    .secao {
+        padding: 40px 0;
+    }
+}

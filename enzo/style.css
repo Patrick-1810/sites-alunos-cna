@@ -1,0 +1,75 @@
+/* Configurações gerais e paleta de cores */
+:root { --mar: #123f46; --verde: #176b67; --areia: #f7f4ed; --sol: #ffd18a; --texto: #486064; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: var(--areia); color: var(--mar); line-height: 1.7; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+.container { width: min(1120px, 90%); margin: auto; }
+h1, h2, h3 { line-height: 1.15; }
+h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -1.5px; }
+/* Navegação e botões */
+.topo { background: #fffdf8; }
+.menu { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.marca { font-size: 2rem; font-weight: 800; letter-spacing: -2px; }
+.marca span { color: #db8b40; }
+.links { display: flex; gap: 30px; font-size: .95rem; font-weight: 600; }
+.links a:hover, .link-destaque:hover { color: #b56b2b; }
+.botao { display: inline-block; background: var(--sol); color: #263b39; padding: 14px 24px; border-radius: 8px; font-weight: 700; transition: transform .2s, background .2s; }
+.botao:hover { background: #ffe0ad; transform: translateY(-3px); }
+.botao-menu { background: var(--mar); color: white; font-size: .9rem; }
+.botao-menu:hover { background: var(--verde); }
+/* Banner com imagem de fundo */
+.hero { min-height: 650px; position: relative; display: flex; align-items: center; color: white; background: linear-gradient(90deg, rgba(10,35,39,.86), rgba(10,35,39,.25)), url('mar.jpg') center 43% / cover; padding: 80px 0; }
+.hero-conteudo { padding-bottom: 30px; }
+.etiqueta { display: inline-block; font-size: .78rem; letter-spacing: 3px; font-weight: 700; color: var(--sol); margin-bottom: 24px; }
+.hero h1 { font-family: Georgia, serif; font-size: clamp(3rem, 7vw, 5.7rem); font-weight: 400; letter-spacing: -2px; max-width: 850px; }
+.hero p { max-width: 520px; font-size: 1.15rem; margin: 25px 0 32px; color: #fff9ef; }
+.legenda-hero { position: absolute; bottom: 24px; right: 5%; font-size: .8rem; color: #fff; }
+/* Experiências: imagem e texto lado a lado */
+.experiencias { display: grid; grid-template-columns: 1fr 1.15fr; gap: 75px; align-items: center; padding: 100px 0; }
+.foto-experiencia { position: relative; }
+.foto-experiencia img { width: 100%; height: 440px; object-fit: cover; border-radius: 18px; }
+.foto-experiencia span { position: absolute; bottom: 20px; left: 20px; background: #fffdf5; padding: 10px 18px; border-radius: 6px; font-size: .9rem; }
+.subtitulo { display: block; color: var(--verde); font-size: .78rem; font-weight: 800; letter-spacing: 2.5px; margin-bottom: 16px; }
+.texto-experiencia p { color: var(--texto); margin-top: 20px; }
+.beneficios { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; }
+.beneficios span { background: #e4ece5; padding: 7px 13px; border-radius: 20px; font-size: .85rem; font-weight: 600; }
+.link-destaque { font-weight: 700; color: var(--verde); }
+/* Cards de praias */
+.destinos { background: #e8efeb; padding: 85px 0; }
+.introducao { color: var(--texto); margin: 12px 0 32px; }
+.grade-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card { background: #fffdf8; border-radius: 15px; overflow: hidden; box-shadow: 0 8px 25px #123f4610; transition: transform .25s, box-shadow .25s; display: flex; flex-direction: column; }
+.card:hover { transform: translateY(-7px); box-shadow: 0 15px 35px #123f4625; }
+.card-topo { min-height: 155px; padding: 20px; position: relative; overflow: hidden; color: white; }
+.card-topo > span:first-child { font-size: .72rem; letter-spacing: 1.5px; font-weight: 700; }
+.azul { background: linear-gradient(135deg,#174b69,#3b8293); }
+.verde { background: linear-gradient(135deg,#18554e,#4a9180); }
+.areia { background: linear-gradient(135deg,#89572f,#bd8854); }
+.simbolo { position: absolute; font-family: Georgia,serif; font-size: 190px; line-height: 1; right: -5px; bottom: -50px; opacity: .23; }
+.card-corpo { padding: 26px; display: flex; flex-direction: column; flex: 1; }
+.card h3 { font-size: 1.5rem; }
+.card p { color: var(--texto); margin: 14px 0 24px; }
+.card a { color: var(--verde); font-weight: 700; margin-top: auto; }
+.card a:hover { text-decoration: underline; }
+/* Encerramento e rodapé */
+.convite { text-align: center; padding: 85px 0; }
+.convite p { margin: 16px 0 24px; color: var(--texto); }
+footer { background: var(--mar); color: #fffdf8; padding: 28px 0; }
+.rodape { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.rodape p, .rodape > a:last-child { font-size: .85rem; }
+a:focus-visible { outline: 3px solid #e09a45; outline-offset: 5px; }
+/* Adaptação para celulares e tablets */
+@media (max-width: 800px) {
+    .menu { flex-wrap: wrap; justify-content: center; padding: 15px 0; gap: 12px 24px; }
+    .links { gap: 18px; }
+    .botao-menu { display: none; }
+    .hero { min-height: 560px; }
+    .experiencias { grid-template-columns: 1fr; gap: 35px; padding: 60px 0; }
+    .foto-experiencia img { height: 330px; }
+    .grade-cards { grid-template-columns: 1fr; }
+    .destinos, .convite { padding: 60px 0; }
+    .rodape { flex-direction: column; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
